@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none" aria-hidden="true">
+  <g stroke="#B08155" stroke-linecap="round">
+    <path d="M-40 46C160 12 300 108 510 78S900 8 1240 74" stroke-width="2.4" opacity=".16"/>
+    <path d="M-40 96C170 62 330 150 540 118S930 56 1240 122" stroke-width="1.4" opacity=".2"/>
+    <path d="M-40 150C190 104 350 200 560 168S950 106 1240 178" stroke-width="2" opacity=".13"/>
+    <path d="M-40 206C180 170 360 250 570 224S960 160 1240 232" stroke-width="1.2" opacity=".22"/>
+    <path d="M-40 268C210 218 380 310 590 282S980 220 1240 292" stroke-width="2.6" opacity=".12"/>
+    <path d="M-40 330C200 292 390 372 600 346S990 288 1240 358" stroke-width="1.3" opacity=".2"/>
+    <path d="M-40 392C220 344 400 432 610 404S1000 346 1240 418" stroke-width="2" opacity=".14"/>
+    <path d="M-40 456C200 420 410 492 620 468S1010 412 1240 482" stroke-width="1.2" opacity=".22"/>
+    <path d="M-40 520C230 474 420 560 630 532S1020 476 1240 548" stroke-width="2.2" opacity=".12"/>
+    <path d="M-40 584C210 548 430 620 640 596S1030 540 1240 612" stroke-width="1.4" opacity=".2"/>
+    <path d="M-40 648C240 604 440 688 650 660S1040 606 1240 676" stroke-width="2" opacity=".13"/>
+    <path d="M-40 710C220 674 450 746 660 722S1050 668 1240 738" stroke-width="1.2" opacity=".2"/>
+  </g>
+  <g stroke="#8F633C" stroke-linecap="round">
+    <path d="M-40 122C190 84 340 170 550 142S940 84 1240 152" stroke-width="1" opacity=".18"/>
+    <path d="M-40 236C200 194 370 280 580 252S970 194 1240 262" stroke-width="1" opacity=".16"/>
+    <path d="M-40 424C210 382 400 460 610 434S1000 378 1240 448" stroke-width="1" opacity=".17"/>
+    <path d="M-40 556C220 512 430 594 640 568S1030 512 1240 582" stroke-width="1" opacity=".16"/>
+    <path d="M-40 680C230 638 450 714 660 690S1050 636 1240 704" stroke-width="1" opacity=".18"/>
+  </g>
+  <g stroke="#8F633C" opacity=".24">
+    <ellipse cx="286" cy="238" rx="22" ry="7"/>
+    <ellipse cx="286" cy="238" rx="36" ry="12"/>
+    <ellipse cx="286" cy="238" rx="50" ry="17"/>
+    <ellipse cx="286" cy="238" rx="64" ry="22"/>
+    <ellipse cx="888" cy="520" rx="16" ry="5"/>
+    <ellipse cx="888" cy="520" rx="28" ry="9"/>
+    <ellipse cx="888" cy="520" rx="42" ry="14"/>
+  </g>
+</svg>
