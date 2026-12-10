@@ -88,6 +88,10 @@ sitemap.xml           карта сайта
 
 ## Деплой
 
+Сайт уже опубликован на GitHub Pages:
+**https://umar161.github.io/rama-mebel/** — репозиторий `umar161/rama-mebel`, ветка `main`.
+Это временный адрес до подключения домена; canonical и sitemap указывают на `https://rama-mebel.ru/`.
+
 1. **Netlify / Vercel** — перетащить папку целиком, домен подключить в настройках.
 2. **Обычный хостинг** — загрузить файлы в корень `public_html` по FTP.
 3. **GitHub Pages** — репозиторий → Settings → Pages → ветка `main`, папка `/root`.
